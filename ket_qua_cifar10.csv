@@ -1,0 +1,4 @@
+Cấu hình mô hình,Training Loss (tốt nhất),Validation Acc (%),Thời gian train (s),Số epoch hội tụ
+B1: CNN Cơ bản (SGD),0.559,70.19,576.24,20
+"B2: Cải tiến (Dropout 0.25, SGD+Momentum)",0.0446,81.65,721.76,22
+"B2: Cải tiến (Dropout 0.5, Adam)",0.2588,80.47,744.43,16
